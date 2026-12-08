@@ -80,6 +80,8 @@ Under the Companies Act, 2017, the SECP notifies accounting standards on the rec
 
 Both apply to annual reporting periods beginning on or after **1 January 2027**.
 
+*Source note:* the S.R.O. 2444(I)/2025 document was not available from the SECP website at the time of writing. However, ICAP's *IFRS Accounting and Sustainability Disclosure Standards Adoption Status* (as at 1 January 2026) refers to S.R.O. 2444(I)/2025 dated 12 December 2025 as replacing IAS 1 with IFRS 18 for annual reporting periods beginning on or after 1 January 2027. It also shows 1 January 2027 as the SECP effective date for IFRS 18 (see References).
+
 Implications for Saher:
 
 - As a **PSX-listed company**, Saher must apply IFRS 18 in full. IFRS 19 is not available to it.
@@ -273,4 +275,7 @@ Not available in the information provided; confirm before finalising:
 - S.R.O. 633(I)/2014 dated 10 July 2014 (notified IFRS, as modified)
 - Companies Act, 2017: sections 225 and 510; Fourth Schedule
 
-*Note: the S.R.O. 2444 PDF could not be retrieved directly from the SECP website at the time of writing. Its operative terms (powers, standards replaced, effective date and the scope of IFRS 19) were confirmed from KPMG Pakistan's Accounting Newsletter Q4 2025 and from the notes to the half-yearly report of EFU General Insurance Limited for 2026.*
+**Institute of Chartered Accountants of Pakistan**
+- ICAP, *IFRS Accounting and Sustainability Disclosure Standards Adoption Status* (as at 1 January 2026): https://www.icap.net.pk/wp-content/uploads/2026/04/IFRS-Accounting-and-Sustainability-Disclosure-Standards-Adoption-Status.pdf
+
+*Note on the source for S.R.O. 2444(I)/2025: the notification is listed on the SECP website, but the document itself was not available from the SECP website at the time of writing. However, ICAP's adoption status document (as at 1 January 2026, linked above) refers to SECP S.R.O. 2444(I)/2025 dated 12 December 2025, under which IAS 1 is replaced with IFRS 18 for annual reporting periods beginning on or after 1 January 2027. It shows 1 January 2027 as both the IASB and the SECP effective date for IFRS 18 and IFRS 19. The remaining terms of the notification (the powers exercised and the scope of IFRS 19) were corroborated from KPMG Pakistan's Accounting Newsletter Q4 2025 and from the notes to the 2026 half-yearly report of EFU General Insurance Limited.*
