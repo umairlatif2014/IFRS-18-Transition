@@ -73,7 +73,7 @@ Consequential amendments to IAS 7 make **operating profit** the mandatory starti
 
 ## 4. Adoption status in Pakistan
 
-Under the Companies Act, 2017, the SECP notifies accounting standards on the recommendation of ICAP. On **12 December 2025** the SECP issued **S.R.O. 2444(I)/2025** under section 510 read with section 225(1), partially modifying S.R.O. 633(I)/2014 by replacing "IAS 1, Presentation of Financial Statements" with:
+Under the Companies Act, 2017, the SECP notifies accounting standards on the recommendation of ICAP. On **12 December 2025** the SECP issued **S.R.O. 2444(I)/2025** under section 510 read with section 225(1), partially modifying S.R.O. 633(I)/2014 by replacing "IAS 1, Presentation of Financial Statements" with (KPMG Pakistan, Accounting Newsletter Q4 2025; EFU General Insurance Limited, 2026 Half Yearly Report):
 
 - **IFRS 18** *Presentation and Disclosure in Financial Statements*; and
 - **IFRS 19** *Subsidiaries without Public Accountability: Disclosures*, which is optional and limited to unlisted subsidiaries without public accountability.
@@ -278,4 +278,8 @@ Not available in the information provided; confirm before finalising:
 **Institute of Chartered Accountants of Pakistan**
 - ICAP, *IFRS Accounting and Sustainability Disclosure Standards Adoption Status* (as at 1 January 2026): https://www.icap.net.pk/wp-content/uploads/2026/04/IFRS-Accounting-and-Sustainability-Disclosure-Standards-Adoption-Status.pdf
 
-*Note on the source for S.R.O. 2444(I)/2025: the notification is listed on the SECP website, but the document itself was not available from the SECP website at the time of writing. However, ICAP's adoption status document (as at 1 January 2026, linked above) refers to SECP S.R.O. 2444(I)/2025 dated 12 December 2025, under which IAS 1 is replaced with IFRS 18 for annual reporting periods beginning on or after 1 January 2027. It shows 1 January 2027 as both the IASB and the SECP effective date for IFRS 18 and IFRS 19. The remaining terms of the notification (the powers exercised and the scope of IFRS 19) were corroborated from KPMG Pakistan's Accounting Newsletter Q4 2025 and from the notes to the 2026 half-yearly report of EFU General Insurance Limited.*
+**Other sources used to corroborate S.R.O. 2444(I)/2025**
+- KPMG Taseer Hadi & Co. (KPMG in Pakistan), *Accounting and sustainability reporting newsletter – Q4 2025*, section "SECP notifies IFRS-18 & IFRS-19" (January 2026): https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf
+- EFU General Insurance Limited, *2026 Half Yearly Report*, notes to the condensed interim financial statements (standards effective for periods beginning on or after 1 January 2027: Adoption of IFRS 18 and IFRS 19): https://efuinsurance.com/resource/financials/financial-reports/2nd_qtr_2026.pdf
+
+*Note on the source for S.R.O. 2444(I)/2025: the notification is listed on the SECP website, but the document itself was not available from the SECP website at the time of writing. However, ICAP's adoption status document (as at 1 January 2026, linked above) refers to SECP S.R.O. 2444(I)/2025 dated 12 December 2025, under which IAS 1 is replaced with IFRS 18 for annual reporting periods beginning on or after 1 January 2027. It shows 1 January 2027 as both the IASB and the SECP effective date for IFRS 18 and IFRS 19. The remaining terms of the notification (the powers exercised and the scope of IFRS 19) were corroborated from KPMG Pakistan's Accounting Newsletter Q4 2025 and from the notes to the 2026 half-yearly report of EFU General Insurance Limited (both listed above).*
