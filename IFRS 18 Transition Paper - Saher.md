@@ -80,8 +80,6 @@ Under the Companies Act, 2017, the SECP notifies accounting standards on the rec
 
 Both apply to annual reporting periods beginning on or after **1 January 2027**.
 
-*Source note:* the S.R.O. 2444(I)/2025 document was not available from the SECP website at the time of writing. However, ICAP's *IFRS Accounting and Sustainability Disclosure Standards Adoption Status* (as at 1 January 2026) refers to S.R.O. 2444(I)/2025 dated 12 December 2025 as replacing IAS 1 with IFRS 18 for annual reporting periods beginning on or after 1 January 2027. It also shows 1 January 2027 as the SECP effective date for IFRS 18 (see References).
-
 Implications for Saher:
 
 - As a **PSX-listed company**, Saher must apply IFRS 18 in full. IFRS 19 is not available to it.
@@ -281,5 +279,3 @@ Not available in the information provided; confirm before finalising:
 **Other sources used to corroborate S.R.O. 2444(I)/2025**
 - KPMG Taseer Hadi & Co. (KPMG in Pakistan), *Accounting and sustainability reporting newsletter – Q4 2025*, section "SECP notifies IFRS-18 & IFRS-19" (January 2026): https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf
 - EFU General Insurance Limited, *2026 Half Yearly Report*, notes to the condensed interim financial statements (standards effective for periods beginning on or after 1 January 2027: Adoption of IFRS 18 and IFRS 19): https://efuinsurance.com/resource/financials/financial-reports/2nd_qtr_2026.pdf
-
-*Note on the source for S.R.O. 2444(I)/2025: the notification is listed on the SECP website, but the document itself was not available from the SECP website at the time of writing. However, ICAP's adoption status document (as at 1 January 2026, linked above) refers to SECP S.R.O. 2444(I)/2025 dated 12 December 2025, under which IAS 1 is replaced with IFRS 18 for annual reporting periods beginning on or after 1 January 2027. It shows 1 January 2027 as both the IASB and the SECP effective date for IFRS 18 and IFRS 19. The remaining terms of the notification (the powers exercised and the scope of IFRS 19) were corroborated from KPMG Pakistan's Accounting Newsletter Q4 2025 and from the notes to the 2026 half-yearly report of EFU General Insurance Limited (both listed above).*
